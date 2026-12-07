@@ -28,6 +28,26 @@ export const TIPOS = {
 
 export const blogPosts = [
   {
+    slug: "barbera-del-valles",
+    title: "Instalación de Puerta de Seguridad en Barberà del Vallès",
+    location: "Barberà del Vallès, Barcelona",
+    tipo: TIPOS.PUERTA,
+    cover: `${BASE}/BARBERA-DEL-VALLES/despues1.webp`,
+    excerpt:
+      "Sustituimos la antigua puerta blanca de madera de una casa adosada por una puerta de seguridad WONLY negra con cerradura inteligente.",
+    description:
+      "Instalación de una puerta de seguridad WONLY en una casa adosada de Barberà del Vallès. Retiramos la antigua puerta blanca de madera con cuarterones y colocamos una puerta de seguridad negra con cerradura inteligente, respetando el montante acristalado superior y el porche en arco de la entrada. Mostramos el estado previo, el desmontaje de la puerta antigua y el resultado final de día, de noche y desde el interior.",
+    media: [
+      { type: "image", before: true, src: `${BASE}/BARBERA-DEL-VALLES/antes1.webp`, alt: "Antigua puerta blanca de madera con cuarterones en la entrada de una casa en Barberà del Vallès" },
+      { type: "video", before: true, src: `${BASE}/BARBERA-DEL-VALLES/desmontaje1.mp4`, alt: "Desmontaje de la puerta antigua en Barberà del Vallès" },
+      { type: "video", before: true, src: `${BASE}/BARBERA-DEL-VALLES/desmontaje2.mp4`, alt: "Retirada de la hoja de la puerta antigua en Barberà del Vallès" },
+      { type: "image", src: `${BASE}/BARBERA-DEL-VALLES/despues1.webp`, alt: "Puerta de seguridad WONLY negra con cerradura inteligente bajo el porche en arco de una casa en Barberà del Vallès" },
+      { type: "image", src: `${BASE}/BARBERA-DEL-VALLES/despues2.webp`, alt: "La nueva puerta de seguridad iluminada de noche en Barberà del Vallès" },
+      { type: "image", src: `${BASE}/BARBERA-DEL-VALLES/despues3.webp`, alt: "Detalle de la puerta de seguridad negra con montante superior y cerradura inteligente" },
+      { type: "image", src: `${BASE}/BARBERA-DEL-VALLES/despues4.webp`, alt: "Vista interior de la puerta de seguridad desde el recibidor de la vivienda" },
+    ],
+  },
+  {
     slug: "tiana",
     title: "Instalación de Puerta de Seguridad en Tiana",
     location: "Tiana, Barcelona",
