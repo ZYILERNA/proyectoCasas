@@ -28,6 +28,46 @@ export const TIPOS = {
 
 export const blogPosts = [
   {
+    slug: "cerradura-inteligente-plaza-europa-lhospitalet",
+    title: "Cerradura Inteligente en Plaza Europa, L'Hospitalet",
+    location: "Plaza Europa (Gran Via 2), L'Hospitalet de Llobregat",
+    tipo: TIPOS.CERRADURA,
+    cover: `${BASE}/LHOSPITALET-PLAZA-EUROPA/despues1.webp`,
+    excerpt:
+      "Sustituimos el pomo y la cerradura de una puerta acorazada con acabado en madera por una cerradura inteligente WONLY, sin cambiar la puerta.",
+    description:
+      "Instalación de una cerradura inteligente WONLY en una vivienda de Plaza Europa, Gran Via 2, en L'Hospitalet de Llobregat. La puerta acorazada original, con acabado en madera a juego con el revestimiento del rellano, se conserva: desmontamos el panel, adaptamos los mecanizados y sustituimos el pomo y la cerradura de llave por una cerradura inteligente negra. Mostramos el estado previo, el proceso de adaptación y el resultado final.",
+    media: [
+      { type: "image", before: true, src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/antes1.webp`, alt: "Puerta con acabado en madera y pomo antes de instalar la cerradura inteligente en Plaza Europa, L'Hospitalet" },
+      { type: "video", before: true, src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/proceso1.mp4`, alt: "Desmontaje del panel de la puerta para adaptar la cerradura inteligente" },
+      { type: "video", before: true, src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/proceso2.mp4`, alt: "Puerta acorazada sin el panel de madera durante la instalación" },
+      { type: "video", before: true, src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/proceso3.mp4`, alt: "Mecanizado del canto de la puerta para la nueva cerradura" },
+      { type: "image", src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/despues1.webp`, alt: "Puerta con acabado en madera y cerradura inteligente WONLY negra en Plaza Europa, L'Hospitalet" },
+      { type: "image", src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/despues2.webp`, alt: "Detalle de la cerradura inteligente WONLY instalada en la puerta de madera" },
+      { type: "image", zona: true, src: `${BASE}/LHOSPITALET-PLAZA-EUROPA/zona1.webp`, alt: "Torre de Plaza Europa en la Gran Via de L'Hospitalet de Llobregat" },
+    ],
+  },
+  {
+    slug: "cerradura-inteligente-gava",
+    title: "Instalación de Cerradura Inteligente en Gavà",
+    location: "Gavà, Barcelona",
+    tipo: TIPOS.CERRADURA,
+    cover: `${BASE}/GAVA-CERRADURA/despues1.webp`,
+    excerpt:
+      "Adaptamos una puerta blanca existente para instalar una cerradura inteligente WONLY con teclado numérico.",
+    description:
+      "Instalación de una cerradura inteligente WONLY en una puerta blanca existente en Gavà. Sin cambiar la puerta, realizamos los mecanizados necesarios en la hoja y el canto para alojar la nueva cerradura, con teclado numérico y apertura sin llave. En los vídeos se ve el proceso de adaptación y en las fotos, el resultado final.",
+    media: [
+      { type: "video", before: true, src: `${BASE}/GAVA-CERRADURA/proceso1.mp4`, alt: "Mecanizados en la puerta blanca para la cerradura inteligente en Gavà" },
+      { type: "video", before: true, src: `${BASE}/GAVA-CERRADURA/proceso2.mp4`, alt: "Corte de la hoja de la puerta para adaptar la cerradura" },
+      { type: "video", before: true, src: `${BASE}/GAVA-CERRADURA/proceso3.mp4`, alt: "Taladrado del canto de la puerta para la nueva cerradura" },
+      { type: "video", before: true, src: `${BASE}/GAVA-CERRADURA/proceso4.mp4`, alt: "Preparación de los orificios de la cerradura inteligente" },
+      { type: "video", before: true, src: `${BASE}/GAVA-CERRADURA/proceso5.mp4`, alt: "Ajuste final de los mecanizados en la puerta" },
+      { type: "image", src: `${BASE}/GAVA-CERRADURA/despues1.webp`, alt: "Puerta blanca con cerradura inteligente WONLY negra instalada en Gavà" },
+      { type: "image", src: `${BASE}/GAVA-CERRADURA/despues2.webp`, alt: "Detalle del teclado numérico de la cerradura inteligente WONLY" },
+    ],
+  },
+  {
     slug: "tiana",
     title: "Instalación de Puerta de Seguridad en Tiana",
     location: "Tiana, Barcelona",
