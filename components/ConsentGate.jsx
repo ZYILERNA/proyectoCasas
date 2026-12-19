@@ -6,17 +6,6 @@ import { usePathname } from "next/navigation";
 
 const CONSENT_VERSION = 2;
 
-const Analytics = dynamic(
-  () => import("@vercel/analytics/next").then((module) => module.Analytics),
-  { ssr: false },
-);
-const SpeedInsights = dynamic(
-  () =>
-    import("@vercel/speed-insights/next").then(
-      (module) => module.SpeedInsights,
-    ),
-  { ssr: false },
-);
 const VisitTracker = dynamic(() => import("./VisitTracker"), { ssr: false });
 
 function readConsent() {
@@ -59,11 +48,5 @@ export default function ConsentGate() {
 
   if (pathname.startsWith("/wonly-panel") || !consent?.analytics) return null;
 
-  return (
-    <>
-      <Analytics />
-      <SpeedInsights />
-      <VisitTracker />
-    </>
-  );
+  return <VisitTracker />;
 }

@@ -16,6 +16,10 @@ const nextConfig = {
   compress: true,
   poweredByHeader: false,
   images: {
+    // The Vercel image optimization quota is exhausted (HTTP 402
+    // OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED), which broke every uncached
+    // image. Assets are already pre-optimized WebP, so serve them directly.
+    unoptimized: true,
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 86400,
     remotePatterns,
