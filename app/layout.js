@@ -1,6 +1,6 @@
 import "./globals.css";
 
-// IMPORTACIONES DE COMPONENTES Y VERCEL (Rutas corregidas)
+// IMPORTACIONES DE COMPONENTES
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import CookieBanner from '../components/CookieBanner';

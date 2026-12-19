@@ -32,7 +32,7 @@ const cookieSections = [
     id: "analiticas",
     title: "3. Cookies de Rendimiento y Análisis",
     icon: <BarChart3 size={24} className="text-[#D4A868]"/>,
-    content: "Si las acepta, activamos Vercel Analytics, Speed Insights y nuestra medición interna de visitas para conocer el uso y el rendimiento del sitio. Permanecen desactivados hasta que das tu consentimiento y puede retirarlo en cualquier momento."
+    content: "Si las acepta, activamos nuestra medición interna de visitas para conocer el uso del sitio. Permanecen desactivados hasta que das tu consentimiento y puede retirarlo en cualquier momento."
   },
   {
     id: "traduccion",
@@ -44,7 +44,7 @@ const cookieSections = [
     id: "terceros",
     title: "5. Servicios de Terceros",
     icon: <Globe size={24} className="text-[#D4A868]"/>,
-    content: "Utilizamos Vercel para analítica y rendimiento únicamente con consentimiento, Google Translate cuando solicita una traducción y Formspree para entregar las consultas enviadas desde el formulario. Cada proveedor se rige además por su propia política de privacidad."
+    content: "Utilizamos Google Translate cuando solicita una traducción y Formspree para entregar las consultas enviadas desde el formulario. Cada proveedor se rige además por su propia política de privacidad."
   },
   {
     id: "gestion",
